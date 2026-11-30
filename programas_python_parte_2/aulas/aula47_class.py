@@ -3,6 +3,12 @@ Classe, Atributo de Instancia
 
     Em Programação Orientada a Objetos (POO), classe é a estrutura fundamental que define um NOVO TIPO DE DADO, agrupando dados (atributos) e comportamentos (métodos) em uma única unidade.
 
+    PILARES PARA POO:
+        Abstração
+        Polimorfismo
+        Encapsulamento
+        Herança
+
     Funcionam como um modelo/planta para que, a partir delas, sejam construídos objetos, também chamados de instâncias.
 
     Os objetos gerados pela classe podem usar seus dados internos para realizar várias ações.
