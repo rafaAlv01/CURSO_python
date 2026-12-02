@@ -15,7 +15,7 @@ ENCAPSULAMENTO (modificadores de acesso: public, protected, private)
 
             2. sintaxe: __atributo   (Atributos Privados e Name Mangling)
                 Quando um atributo é nomeado com dois sublinhados no início (ex: self.__saldo), o Python aplica uma transformação automática de nome chamada Name Mangling. O atributo é armazenado internamento no dicionário do objeto como _NomeDaClasse__atributo. Esse recurso visa prevenir a sobrescrita acidental de atributos internos por subclasses em estruturas de herança, e não criar uma tranca inviolável.
-
+    
     ENCAPSULAMENTO PYTHONICO COM PROPRIEDADES (@property)
 
         A orientação idiomática em Python é começar com atributos públicos simples. Caso surja a necessidade de aplicar validações de dados ou regras de negócio, promove-se o atributo público a uma @property (com getter e setter).
