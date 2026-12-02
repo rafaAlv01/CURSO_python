@@ -1,0 +1,9 @@
+Success: Tenho um emprego - LogFileMixin
+Error: Quero um emprego - LogFileMixin
+Success: Tenho um emprego - LogFileMixin
+Error: Quero um emprego - LogFileMixin
+Success: Tenho um emprego - LogFileMixin
+Error: Quero um emprego - LogFileMixin
+Success: Tenho um emprego - LogFileMixin
+Error: Quero um emprego - LogFileMixin
+Success: Tenho um emprego - LogFileMixin
