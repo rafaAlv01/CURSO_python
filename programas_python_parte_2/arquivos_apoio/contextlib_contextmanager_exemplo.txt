@@ -1,0 +1,1 @@
+Criando Context Manager com o decorador @contextmanager.
